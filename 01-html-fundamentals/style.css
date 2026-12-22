@@ -1,0 +1,23 @@
+body {
+    background-color: grey;
+}
+
+/*ID*/
+#main-title {
+    color: black;
+    font-size: 32px;
+}
+
+/*CLASSE*/
+.description {
+    color: black;
+    font-size: 16px;
+}
+
+.section-title {
+    color: coral;
+}
+
+li {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
